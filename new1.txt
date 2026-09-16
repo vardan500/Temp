@@ -1,0 +1,78 @@
+**Management groups
+
+Tenant Root
+    ├── Corp-IT
+ 
+		├── Platform
+ 
+		├── Production
+ 
+		├── Non-Production (Development)
+ 
+		├── Sandbox
+ 
+		└── Retired
+ 
+Platform MG
+ 
+	Purpose:
+ 
+			Shared infrastructure (future)
+			Connectivity (future)
+			Common services (future)
+			AD Server (Phase1/2)
+
+Production MG
+ 
+	Purpose:
+ 
+		Regulated production workloads
+Non-Production MG
+ 
+	Purpose:
+ 
+			Dev
+			QA
+			Staging
+ 
+**Subscriptions
+
+Tenant Root
+ 
+	├── Platform
+ 
+		└── TCU-PLATFORM-PROD
+ 
+	├── Production
+ 
+		├── TCU-PROD (existing Production no name change for now)
+ 
+		└── TCU-AI-PROD (future)
+ 
+	├── Non-Production
+ 
+		└── TCU-NONPROD (Development)
+		
+		
+Now that a new subsription will be created called TCU-PLATFORM-PROD which will have domain controllers, create a new version of @docs\landing-zone-design.md called landing-zone-design-v2.md and add new VNET and subnets for these domain controllers and assign them IP address ranges.
+Also, in new VNETs created in production and development subscriptions, we will have following subnets - assign them IP address ranges. Also keep IP range /24 or less:
+tcu-p-usw-mig-mgmt-snet-01
+tcu-p-usw-mig-pe-snet-01
+tcu-p-usw-mig-web-snet-01
+tcu-p-usw-mig-app-snet-01
+tcu-p-usw-mig-data-snet-01
+tcu-p-usw-mig-infra-snet-01
+
+Subnets below are per group (new groups may be added in future. Come up with IP address ranges
+
+tcu-p-usw-mig-devops-snet-01
+tcu-p-usw-mig-engineering-snet-01
+tcu-p-usw-mig-centralops-snet-01
+tcu-p-usw-mig-dataeng-snet-01
+tcu-p-usw-mig-membereng-snet-01
+tcu-p-usw-mig-conslending-snet-01
+tcu-p-usw-mig-accounting-snet-01
+tcu-p-usw-mig-fraudops-snet-01
+
+
+ 
